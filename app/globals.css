@@ -1,0 +1,17 @@
+:root {
+  --maxw: 960px;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 16px;
+}
